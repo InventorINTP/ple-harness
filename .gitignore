@@ -2,6 +2,7 @@
 # .env is committed on purpose (the competition reads it from your private repository): never list it here.
 .venv/
 __pycache__/
+.pytest_cache/
 *.pyc
 runs/
 node_modules/
